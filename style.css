@@ -1,0 +1,444 @@
+*{
+ margin: 0;
+ padding: 0;
+ box-sizing: border-box;
+ font-family: Arial, Helvetica, sans-serif;
+ text-decoration: none;
+ list-style: none;   
+}
+
+:root{
+    --primary-color: #ffffff;
+    --dark: #000000;
+    --secondary-color: #00c900;
+    --accent: #e2f9e2;
+    --transform: translateY(-5px);
+    --transition: all .5s;
+    --border: 1px solid #11ce00;
+}
+.container{
+    width: 100%;
+    max-width: 1400px;
+    background: #ffffff;
+}
+.section-1{
+    width: 100%;
+    height:  100vh;
+    overflow: hidden;
+}
+header{
+    width: 95%;
+    padding: .5rem 1.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    left: 29px;
+    top: 10px;
+    border: 1px solid black;
+    border-radius: 15px;
+}
+header .logo img{
+    width: 150px;
+}
+header nav ul{
+    display: flex;
+}
+ li a{
+    font-size: 18px;
+    font-weight: 500;
+    color: #000000;
+    margin: 0 auto;
+    padding: 1rem 2rem;
+}
+li a:hover{
+    color: #00be29;
+}
+.btn{
+    background: var(--primary-color);
+    border: var(--border);
+    display: inline;
+    flex-wrap: nowrap;
+    border-radius: 5px;
+    padding: .5rem 1.2rem;
+    cursor: pointer;
+}
+.btn:hover{
+    background: var(--secondary-color);
+    color: #ffffff;
+}
+.none{
+    background: none;
+    border: none;
+}
+.none:hover{
+    background: none;
+    color: green;
+}
+.main{
+    position: relative;
+    left: 30px;
+    top: 150px;
+}
+.main .main-title{
+    font-size: 18px;
+    color: var(--secondary-color);
+    margin-bottom: 20px;
+}
+.main h2{
+    font-size: 35px;
+    font-weight: 400;
+    width: 25%;
+}
+.main h2 span{
+    color: var(--secondary-color);
+}
+.main .text{
+    width: 230px;
+    height: 60px;
+    position: relative;
+    top: -5px;
+    left: 60px;
+    margin-bottom: 10px;
+}
+.main p{
+    font-size: 18px;
+    width: 30%;
+    margin-bottom: 40px;
+}
+.main .btn{
+    background: var(--secondary-color);
+    color: var(--primary-color);
+    border: none;
+    padding: 1rem 1.4rem;
+}
+.main .btn:hover{
+    background: var(--primary-color);
+    color: var(--secondary-color);
+    border: 1px solid black;
+}
+.right-side{
+    position: relative;
+    top: -450px;
+    left: 700px;
+}
+.right-side img{
+    width: 700px;
+    position: relative;
+    top: -20px;
+    left: -185px;
+    z-index: 1;
+}
+.rounde{
+    width: 130px;
+    height: 130px;
+    background: var(--secondary-color);
+    color: var(--primary-color);
+    border-radius: 50%;
+    position: relative;
+    top: -550px;
+    left: -90px;
+}
+.rounde .icon{
+    position: relative;
+    top: 15px;
+    font-size: 40px;
+    left: 45px;
+}
+.rounde h3{
+    font-size: 25px;
+    position: relative;
+    left: 34px;
+    top: 8px;
+}
+.rounde p{
+    font-size: 15px;
+    position: relative;
+    top: 10px;
+    left: 44px;
+}
+.right-side .text{
+    position: relative;
+    top: -680px;
+    left: -150px;
+    height: 280px;
+    transform: rotate(180deg);
+}
+.right-side .rounds{
+    border: 1px solid black;
+    position: absolute;
+    top: 80px;
+    left: 330px;
+}
+.right-side .rounds{
+    background: white;
+    color: var(--secondary-color);
+}
+.rounds h3{
+    position: relative;
+    top: 20px;
+    left: 40px;
+    margin-bottom: 20px;
+}
+.rounds p{
+    font-size: 15px;
+    color: var(--dark);
+    position: relative;
+    left: 50px;
+}
+
+
+.section-2{
+ width: 100%;
+ height: 200vh;
+ overflow: hidden;
+ background: var(--primary-color);
+}
+.section-2 h2{
+    font-size: 40px;
+    position: relative;
+    top: 50px;
+    left: 30px;
+}
+.section-2 h2 span{
+    color: var(--secondary-color);
+} 
+.section-2 .text{
+    position: relative;
+    top: 20px;
+    left: 50px;
+    width: 200px;
+    height: 80px;
+}
+.search-bar{
+    position: relative;
+    width: 350px;
+    top: -70px;
+    left: 900px;
+}
+.search-bar input{
+    width: 100%;
+    padding: 12px 45px 12px 15px;
+    border: var(--border);
+    border-radius: 10px;
+    font-size: 16px;
+    outline: none;
+}
+.search-bar button{
+    position: absolute;
+    right: 5px;
+    top: 50%;
+    transform: translateY(-50%);
+    padding: 8px 15px;
+    border: none;
+    background: var(--accent);
+    border-radius: 10px;
+    cursor: pointer;
+}
+.horizontal-box{
+    width: 94%;
+    background: var(--accent);
+    border-radius: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 3rem 1.5rem;
+    position: relative;
+    left: 35px;
+}
+.nav-bar li{
+    display: inline;
+    margin: 0 auto;
+    padding: .8rem 2rem;
+    cursor: pointer;
+}
+.nav-bar li:hover{
+    color: var(--secondary-color);
+}
+.content-section{
+    width: 90%;
+    height: 130vh;
+    position: relative;
+    left: 60px;
+}
+.content-section .box{
+    width: 350px;
+    height: 410px;
+    border: 1px solid slategrey;
+    border-radius: 15px;
+}
+.content-section .box:hover{
+    transform: scale(1.10);
+    box-shadow: 0 0 10px var(--dark);
+    transition: all 0.5s;
+}
+.content-section .grid-box{
+    display: grid;
+    grid-template-columns: repeat(3, 350px);
+    justify-content: center;
+    gap: 35px;
+    margin: 50px auto;
+}
+.box img{
+    width: 96%;
+    height: 200px;
+    border-radius: 15px;
+    position: relative;
+    left: 7px;
+    top: 5px;
+}
+.round{
+    width: 45px;
+    height: 45px;
+    background: white;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 1px solid slategrey;
+    position: relative;
+    left: 20px;
+    top: 8px;
+}
+.round img{
+    width: 100%;
+    height: 50px;
+    position: relative;
+    left: 0;
+    top: 0;
+}
+.box .name{
+    font-size: 15px;
+    font-weight: 200;
+    color: slategrey;
+    position: relative;
+    left: 75px;
+    top: -25px;
+}
+.box .btn{
+    position: relative;
+    left: 230px;
+    top: -43px;
+    color: var(--secondary-color);
+    background: var(--accent);
+}
+.box h3{
+    width: 90%;
+    font-size: 18px;
+    font-weight: 500;
+    position: relative;
+    left: 15px;
+    top: -18px;
+}
+.box .icon{
+    font-size: 15px;
+    position: relative;
+    top: -15px;
+    left: 13px;
+}
+.box .icons{
+    font-size: 15px;
+    position: relative;
+    top: -40px;
+    left: 230px;
+}
+.price-box{
+    width: 95%;
+    height: 55px;
+    background: var(--accent);
+    border-radius: 10px;
+    position: relative;
+    top: -30px;
+    left: 9px;
+}
+.price-box .price{
+    font-size: 18px;
+    font-weight: 600;
+    color: var(--secondary-color);
+    position: relative;
+    top: 20px;
+    left: 15px;
+}
+.price-box .del-price{
+    font-size: 16px;
+    font-weight: 600;
+    position: relative;
+    left: 110px;
+}
+.del-price::before{
+    content: '';
+    position: absolute;
+    width: 70px;
+    height: 2px;
+    top: 7px;
+    left: -5px;
+    background: rgb(146, 0, 0);
+}
+.price-box .rating{
+    font-size: 15px;
+    position: relative;
+    top: -22px;
+    left: 215px;
+}
+.price-box .pro{
+    position: relative;
+    top: -5px;
+}
+.section-2 .btns a{
+    display: inline;
+    position: relative;
+    top: 30px;
+    left: 570px;
+    padding: 1rem 1.5rem;
+    border-radius: 10px;
+    background: var(--secondary-color);
+    color: var(--primary-color);
+}
+.section-2 .btns a:hover{
+    background: #00a300;
+    color: #e2f9e2;
+}
+.section-3{
+    width: 90%;
+    height: 200px;
+    background: var(--accent);
+    border-radius: 15px;
+    position: relative;
+    left: 60px;
+}
+.section-3 h4{
+    font-size: 15px;
+    font-weight: 200;
+    color: var(--secondary-color);
+    position: relative;
+    left: 40px;
+    top: 30px;
+}
+.section-3 h2{
+    font-size: 35px;
+    width: 40%;
+    position: relative;
+    top: 50px;
+    left: 40px;
+}
+.section-3 h2 span{
+    color: var(--secondary-color);
+}
+.section-3 img{
+    width: 220px;
+    height: 80px;
+    position: relative;
+    left: 50px;
+    top: 20px;
+}
+.section-3 .btn{
+    position: relative;
+    left: 700px;
+    top: -100px;
+    background: var(--secondary-color);
+    color: var(--primary-color);
+    padding: 1rem 1.5rem;
+}
+.section-3 .btn:hover{
+    background: #00a300;
+    border: none;
+    box-shadow: 0 0 4px black;
+}
